@@ -1,0 +1,7 @@
+# Sensitive or local files
+.env              # 🔒 seu arquivo real de variáveis de ambiente (NUNCA subir!)
+__pycache__/      # 🐍 pastas criadas automaticamente pelo Python
+*.log             # 🧾 logs de execução
+*.gz              # 📦 arquivos compactados de backup
+*.sql             # 💾 dumps de banco de dados
+backups/          # 📁 pasta local onde os backups são gerados
